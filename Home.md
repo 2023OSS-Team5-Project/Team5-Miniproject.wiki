@@ -1,1 +1,1 @@
-Welcome to the Team5-Miniproject wiki!
+![image](https://github.com/2023OSS-Team5-Project/Team5-Miniproject/assets/112460787/3fd06b2a-9683-4227-a12b-c37e6a02a746)
